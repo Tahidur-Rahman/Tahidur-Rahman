@@ -1,62 +1,42 @@
-### Hi there, I'm Tahidur Rahman 👋
+### Hi, I'm Tahidur Rahman 👋
 
-I'm a Full-stack capable Mobile App Developer with over 4 years of experience delivering high-quality, cross-platform applications. I specialize in **React Native** and **Flutter**, and I'm passionate about building intuitive, high-performance apps that solve real-world problems.
+**Mobile & Web Developer · AI & Workflow Automation Specialist · Programmatic AI Video Builder**  
+Chattogram, Bangladesh (Remote Worldwide) · 4+ years shipping production apps across 10+ countries · **5.0/5 (70 Fiverr reviews)** · **100% Upwork Job Success**
 
-<p align="left">
-  <a href="https://www.appkarighor.com/" target="_blank">
-    <img src="https://img.shields.io/static/v1?label=|&message=Portfolio&color=23555f&style=plastic&logo=google-chrome&logo-color=white"/>
-  </a>
-  <a href="https://linkedin.com/in/tahidur-rahman" target="_blank">
-    <img src="https://img.shields.io/static/v1?label=|&message=LinkedIn&color=0A66C2&style=plastic&logo=linkedin&logo-color=white"/>
-  </a>
-  <a href="mailto:mdtahidurrahman20@gmail.com">
-    <img src="https://img.shields.io/static/v1?label=|&message=Email%20Me&color=c71610&style=plastic&logo=gmail&logo-color=white"/>
-  </a>
-</p>
+[Live 3D Portfolio](https://tahidur-rahman.github.io) · [LinkedIn](https://www.linkedin.com/in/tahidur-rahman/) · [Fiverr](https://www.fiverr.com/tahidur__rahman?public_mode=true) · [Upwork](https://www.upwork.com/freelancers/~0172768fad6c6495e4) · [YouTube @maptalestv](https://www.youtube.com/@maptalestv) · [Email](mailto:mdtahidurrahman20@gmail.com)
 
 ---
 
-- 🔭 I’m currently working as a Freelance Mobile Developer on **Upwork & Fiverr**, helping startups and businesses build their MVPs and scale their applications.
-- 🌱 I’m currently focused on advanced app architecture and exploring native module development for performance-critical tasks.
-- 💬 Ask me about **React Native, Flutter, Firebase, GraphQL, and cross-platform app development**.
-- 📫 How to reach me: **mdtahidurrahman20@gmail.com**
-- ⚡ Fun fact: ### 🛠️ Languages and Tools
-
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a>
-  <a href="https://dart.dev" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/>
-  </a>
-  <a href="https://reactnative.dev/" target="_blank" rel="noreferrer">
-    <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/>
-  </a>
-  <a href="https://flutter.dev" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/>
-  </a>
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  </a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/>
-  </a>
-    <a href="https://graphql.org" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-</p>
+#### What I Build
+- **Mobile & Web Apps (AI-Accelerated):** Production iOS, Android, and full-stack web apps using React Native, Flutter, Kotlin, SwiftUI, Next.js, TypeScript, and Node.js.
+- **AI Agents & Workflow Automation:** Multi-agent supervisors (`Orchestrator`), Voice AI phone receptionists (`Kotha AI`), Chrome Manifest V3 extensions, MCP servers, and automated lead-gen pipelines.
+- **Programmatic AI Video Studios:** Code-driven Shorts & documentary engines (Python, FFmpeg, Remotion, 5-DOF satellite shaders, Kokoro TTS, Whisper) powering **54+ live Shorts** on [@maptalestv](https://www.youtube.com/@maptalestv).
 
 ---
 
-### 📊 My GitHub Stats
+#### Selected Shipped Work
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Tahidur-Rahman&show_icons=true&theme=radical&rank_icon=github" alt="Tahid's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tahidur-Rahman&layout=compact&theme=radical" alt="Top Langs" />
+| Project | Stack | Highlights & Live Links |
+|---|---|---|
+| **Indianapolis Motor Speedway & Detroit GP** | React Native | Official US race-weekend apps via [CatalystXL](https://catalystxl.com) (**4.4/5, 1.3K+ reviews**) · [IMS iOS](https://apps.apple.com/us/app/indianapolis-motor-speedway/id646494809) · [Detroit GP](https://apps.apple.com/us/app/detroit-gp/id1669570708) |
+| **Cardware AI CMS** | React Native, Multi-Tenant AI | Enterprise content hub unifying Drive, Dropbox, Teams & Slack (**~40% faster update deploys**) |
+| **BAFA 3-App Suite & Kër gi** | Flutter, Node.js, Firebase, Maps | Customer, Merchant & Courier delivery suite + real-estate app · [BAFA](https://www.bafa.sn/) · [App Store](https://apps.apple.com/kz/app/bafa/id6762188171) · [Kër gi](https://apps.apple.com/kz/app/k%C3%ABr-gi/id6762211277) |
+| **Munched** | React Native, AI, Barcode Scanner | AI nutrition & food-label scanner · [Website](https://munchedapp.com/) · [App Store](https://apps.apple.com/sg/app/munched-better-bites/id6740371125) · [Google Play](https://play.google.com/store/apps/details?id=com.munchedapp.munched) |
+| **Helpkey & Zeitläufe** | React Native, Offline-First, GPS | Offline European emergency app & German GPS audio guide · [Helpkey](https://apps.apple.com/kz/app/helpkey/id6753278721) · [Zeitläufe](https://apkpure.com/zeitlaufe/com.zeitlaufe.app) |
+| **MapTales TV & Studio Pro** | Python, FFmpeg, Remotion, Whisper | Autonomous documentary & Shorts engine · [YouTube @maptalestv](https://www.youtube.com/@maptalestv) · [VastCount](https://www.facebook.com/VastCount/) |
+| **Edising** | Windows/macOS, FFmpeg, yt-dlp | Commercial desktop video clipper supporting 1,700+ sites · [edising.pages.dev](https://edising.pages.dev/) · [Repo](https://github.com/Tahidur-Rahman/Edising) |
+| **Open Source** | Flutter, Browser Extensions | [TwinklyFlutter](https://github.com/Tahidur-Rahman/TwinklyFlutter) · [Better-Prompt](https://github.com/Tahidur-Rahman/Better-Prompt) · [auto-refresh-extension](https://github.com/Tahidur-Rahman/auto-refresh-extension) |
+
+---
+
+#### Tech Stack
+- **Mobile:** React Native, Expo, Flutter, Dart, Kotlin, Swift / SwiftUI, Adalo
+- **Web & Frontend:** React 19, Next.js, TanStack Start, TypeScript, JavaScript, Tailwind CSS
+- **Backend & Data:** Node.js, Python, Laravel / PHP, Firebase, Supabase, PostgreSQL, MongoDB, MySQL, Redis
+- **AI, Automation & Video:** OpenAI, Gemini, Claude, Twilio / SIP Voice AI, Chrome MV3, MCP, Remotion, FFmpeg, Whisper, Kokoro TTS
+
+---
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Tahidur-Rahman&show_icons=true&theme=transparent&hide_border=true&count_private=true" alt="Tahidur Rahman GitHub Stats" />
 </p>
