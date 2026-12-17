@@ -1,11 +1,8 @@
 <div align="center">
 
-<!-- Animated Dark-Gold Hero Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D13,50:141824,100:1E2436&height=210&section=header&text=Tahidur%20Rahman&fontSize=52&fontColor=F5F4F0&fontAlignY=38&desc=Mobile%20%26%20Web%20Developer%20%E2%80%A2%20AI%20Automation%20%E2%80%A2%20Programmatic%20Video&descSize=16&descColor=E5B869&descAlignY=62&animation=fadeIn" alt="Tahidur Rahman Banner" />
-
-<!-- Animated Role Subtitle -->
+<!-- Self-Hosted Obsidian-Gold Hero Banner (Zero External Downtime) -->
 <a href="https://tahidur-rahman.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=900&color=E5B869&center=true&vCenter=true&width=680&lines=4%2B+Years+Shipping+Production+Apps+Across+10%2B+Countries;5.0%2F5+Across+70+Fiverr+Reviews+%E2%80%A2+100%25+Upwork+Job+Success;React+Native+%E2%80%A2+Flutter+%E2%80%A2+Next.js+%E2%80%A2+AI+Agents+%E2%80%A2+Video+Studios" alt="Typing SVG" />
+  <img width="100%" src="./assets/banner.svg" alt="Tahidur Rahman — Mobile & Web Developer, AI Automation Specialist, Programmatic AI Video Builder" />
 </a>
 
 <br/>
@@ -106,17 +103,11 @@
   </a>
 </div>
 
----
-
-### GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tahidur-Rahman&show_icons=true&bg_color=0E1016&title_color=E5B869&icon_color=E5B869&text_color=F5F4F0&border_color=232735&border_radius=12&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tahidur-Rahman&layout=compact&bg_color=0E1016&title_color=E5B869&text_color=F5F4F0&border_color=232735&border_radius=12" alt="Top Languages" />
-</div>
-
 <br/>
 
+<!-- Self-Hosted Footer Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0D13,50:141824,100:1E2436&height=90&section=footer" alt="Footer Wave" />
+  <a href="https://tahidur-rahman.github.io/#book">
+    <img width="100%" src="./assets/footer.svg" alt="Let us build something together" />
+  </a>
 </div>
