@@ -3,13 +3,14 @@
 **Mobile & Web Developer · AI & Workflow Automation Specialist · Programmatic AI Video Builder**  
 Chattogram, Bangladesh (Remote Worldwide) · 4+ years shipping production apps across 10+ countries · **5.0/5 (70 Fiverr reviews)** · **100% Upwork Job Success**
 
-[Live 3D Portfolio](https://tahidur-rahman.github.io) · [LinkedIn](https://www.linkedin.com/in/tahidur-rahman/) · [Fiverr](https://www.fiverr.com/tahidur__rahman?public_mode=true) · [Upwork](https://www.upwork.com/freelancers/~0172768fad6c6495e4) · [YouTube @maptalestv](https://www.youtube.com/@maptalestv) · [Email](mailto:mdtahidurrahman20@gmail.com)
+[🌐 Live 3D Portfolio](https://tahidur-rahman.github.io) · [📅 Book 15-Min Call](https://tahidur-rahman.github.io/#book) · [🍽️ Restaurant Demo](https://tahidur-rahman.github.io/demo-restaurant/) · [💈 Booking Demo](https://tahidur-rahman.github.io/demo-booking/) · [Fiverr (5.0/5)](https://www.fiverr.com/tahidur__rahman?public_mode=true) · [Upwork (100%)](https://www.upwork.com/freelancers/~0172768fad6c6495e4) · [LinkedIn](https://www.linkedin.com/in/tahidur-rahman/) · [YouTube @maptalestv](https://www.youtube.com/@maptalestv)
 
 ---
 
 #### What I Build
-- **Mobile & Web Apps (AI-Accelerated):** Production iOS, Android, and full-stack web apps using React Native, Flutter, Kotlin, SwiftUI, Next.js, TypeScript, and Node.js.
-- **AI Agents & Workflow Automation:** Multi-agent supervisors (`Orchestrator`), Voice AI phone receptionists (`Kotha AI`), Chrome Manifest V3 extensions, MCP servers, and automated lead-gen pipelines.
+- **Mobile & Web Apps:** Production iOS, Android, and full-stack web apps built with React Native, Flutter, Kotlin, SwiftUI, Next.js, TypeScript, and Node.js.
+- **Small-Business Ordering & Booking Sites:** Fast, mobile-first HTTPS websites with direct 0%-commission ordering and 24/7 appointment booking ([Try Restaurant Demo](https://tahidur-rahman.github.io/demo-restaurant/) · [Try Booking Demo](https://tahidur-rahman.github.io/demo-booking/)).
+- **AI Agents & 24/7 Workflow Automation:** Multi-agent supervisors (`Orchestrator`), Voice AI phone receptionists (`Kotha AI`), 24/7 cloud lead-discovery & reply engines, Chrome Manifest V3 extensions, and MCP servers.
 - **Programmatic AI Video Studios:** Code-driven Shorts & documentary engines (Python, FFmpeg, Remotion, 5-DOF satellite shaders, Kokoro TTS, Whisper) powering **54+ live Shorts** on [@maptalestv](https://www.youtube.com/@maptalestv).
 
 ---
@@ -22,10 +23,17 @@ Chattogram, Bangladesh (Remote Worldwide) · 4+ years shipping production apps a
 | **Cardware AI CMS** | React Native, Multi-Tenant AI | Enterprise content hub unifying Drive, Dropbox, Teams & Slack (**~40% faster update deploys**) |
 | **BAFA 3-App Suite & Kër gi** | Flutter, Node.js, Firebase, Maps | Customer, Merchant & Courier delivery suite + real-estate app · [BAFA](https://www.bafa.sn/) · [App Store](https://apps.apple.com/kz/app/bafa/id6762188171) · [Kër gi](https://apps.apple.com/kz/app/k%C3%ABr-gi/id6762211277) |
 | **Munched** | React Native, AI, Barcode Scanner | AI nutrition & food-label scanner · [Website](https://munchedapp.com/) · [App Store](https://apps.apple.com/sg/app/munched-better-bites/id6740371125) · [Google Play](https://play.google.com/store/apps/details?id=com.munchedapp.munched) |
-| **Helpkey & Zeitläufe** | React Native, Offline-First, GPS | Offline European emergency app & German GPS audio guide · [Helpkey](https://apps.apple.com/kz/app/helpkey/id6753278721) · [Zeitläufe](https://apkpure.com/zeitlaufe/com.zeitlaufe.app) |
-| **MapTales TV & Studio Pro** | Python, FFmpeg, Remotion, Whisper | Autonomous documentary & Shorts engine · [YouTube @maptalestv](https://www.youtube.com/@maptalestv) · [VastCount](https://www.facebook.com/VastCount/) |
+| **Interactive Business Demos** | Mobile-First Web, Live Cart & Booking | Instant personalized previews for local businesses · [Restaurant Ordering](https://tahidur-rahman.github.io/demo-restaurant/) · [Salon/Gym/Clinic Booking](https://tahidur-rahman.github.io/demo-booking/) |
+| **MapTales TV & Studio Pro** | Python, FFmpeg, Remotion, Whisper | Autonomous documentary & Shorts engine (**54+ live Shorts**) · [YouTube @maptalestv](https://www.youtube.com/@maptalestv) · [VastCount](https://www.facebook.com/VastCount/) |
 | **Edising** | Windows/macOS, FFmpeg, yt-dlp | Commercial desktop video clipper supporting 1,700+ sites · [edising.pages.dev](https://edising.pages.dev/) · [Repo](https://github.com/Tahidur-Rahman/Edising) |
-| **Open Source** | Flutter, Browser Extensions | [TwinklyFlutter](https://github.com/Tahidur-Rahman/TwinklyFlutter) · [Better-Prompt](https://github.com/Tahidur-Rahman/Better-Prompt) · [auto-refresh-extension](https://github.com/Tahidur-Rahman/auto-refresh-extension) |
+| **Helpkey, Zeitläufe & Open Source** | React Native, Flutter, Chrome MV3 | [Helpkey](https://apps.apple.com/kz/app/helpkey/id6753278721) · [Zeitläufe](https://apkpure.com/zeitlaufe/com.zeitlaufe.app) · [TwinklyFlutter](https://github.com/Tahidur-Rahman/TwinklyFlutter) · [Better-Prompt](https://github.com/Tahidur-Rahman/Better-Prompt) |
+
+---
+
+#### 1-Page Tailored CVs (Direct PDF)
+- 📄 [Mobile & Web Developer CV](https://tahidur-rahman.github.io/cv/Tahidur_Rahman_Mobile_Web_Developer_CV.pdf)
+- 📄 [AI & Workflow Automation Specialist CV](https://tahidur-rahman.github.io/cv/Tahidur_Rahman_AI_Automation_Specialist_CV.pdf)
+- 📄 [AI Video & Media Automation Specialist CV](https://tahidur-rahman.github.io/cv/Tahidur_Rahman_AI_Video_Specialist_CV.pdf)
 
 ---
 
