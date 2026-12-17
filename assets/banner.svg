@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Tahidur Rahman Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080B"/>
+      <stop offset="52%" stop-color="#0E121B"/>
+      <stop offset="100%" stop-color="#141926"/>
+    </linearGradient>
+    <radialGradient id="glowGold" cx="84%" cy="22%" r="44%">
+      <stop offset="0%" stop-color="#E5B869" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#E5B869" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#E5B869" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="14%" cy="85%" r="42%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E5B869" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#E5B869" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#F5D693" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#E5B869" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: -0.02em; }
+    .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 500; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 600; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .dot { animation: pulse 2.2s ease-in-out infinite; }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="278" rx="22" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="276" rx="21" fill="url(#grid)"/>
+  <rect x="2" y="2" width="1196" height="276" rx="21" fill="url(#glowGold)"/>
+  <rect x="2" y="2" width="1196" height="276" rx="21" fill="url(#glowTeal)"/>
+
+  <g fill="none" stroke="#E5B869" stroke-opacity="0.14" stroke-width="1.2">
+    <circle cx="1030" cy="140" r="88"/>
+    <circle cx="1030" cy="140" r="134" stroke-dasharray="6 8"/>
+    <circle cx="1030" cy="140" r="182" stroke-opacity="0.08"/>
+  </g>
+  <circle cx="1030" cy="140" r="36" fill="#E5B869" fill-opacity="0.10" stroke="#E5B869" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="1030" y="148" text-anchor="middle" fill="#E5B869" font-size="22" class="mono">&lt;/&gt;</text>
+
+  <rect x="54" y="34" width="252" height="28" rx="14" fill="#34D399" fill-opacity="0.10" stroke="#34D399" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="72" cy="48" r="4.5" fill="#34D399" class="dot"/>
+  <text x="86" y="52.5" fill="#34D399" font-size="11.5" class="mono">AVAILABLE FOR REMOTE PROJECTS</text>
+
+  <text x="54" y="124" fill="#F5F4F0" font-size="54" class="title">Tahidur Rahman</text>
+  <text x="54" y="160" fill="#E5B869" font-size="18.5" class="sub">Mobile &amp; Web Developer  ·  AI &amp; Workflow Automation  ·  Programmatic AI Video</text>
+
+  <rect x="54" y="182" width="760" height="1.5" fill="url(#goldLine)"/>
+
+  <g transform="translate(54, 204)">
+    <rect x="0" y="0" width="166" height="40" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="16" y="18" fill="#F5F4F0" font-size="13.5" class="title">5.0 / 5.0</text>
+    <text x="16" y="33" fill="#9A9FA9" font-size="10.5" class="mono">70 FIVERR REVIEWS</text>
+
+    <rect x="180" y="0" width="174" height="40" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="196" y="18" fill="#34D399" font-size="13.5" class="title">100% JSS</text>
+    <text x="196" y="33" fill="#9A9FA9" font-size="10.5" class="mono">UPWORK JOB SUCCESS</text>
+
+    <rect x="368" y="0" width="186" height="40" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="384" y="18" fill="#E5B869" font-size="13.5" class="title">40+ Shipped</text>
+    <text x="384" y="33" fill="#9A9FA9" font-size="10.5" class="mono">APPS &amp; AI SYSTEMS</text>
+
+    <rect x="568" y="0" width="186" height="40" rx="10" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <text x="584" y="18" fill="#38BDF8" font-size="13.5" class="title">54+ Live Shorts</text>
+    <text x="584" y="33" fill="#9A9FA9" font-size="10.5" class="mono">@MAPTALESTV STUDIO</text>
+  </g>
+</svg>
